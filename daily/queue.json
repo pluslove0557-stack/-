@@ -79,13 +79,19 @@
       "id": "ai-translation",
       "title": "AI 번역 부업 시작하기",
       "target": "외국어를 조금 할 줄 알고 재택 부업을 찾는 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-11-29",
+      "folder": "daily/2026-11-28-ai-translation",
+      "groble_product_id": "LYLzJS"
     },
     {
       "id": "ai-resume",
       "title": "AI로 자소서·이력서 완성하기",
       "target": "취업·이직 서류 작성이 막막한 구직자",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-11-29",
+      "folder": "daily/2026-11-29-ai-resume",
+      "groble_product_id": "BCBMKG"
     },
     {
       "id": "ai-ppt",
