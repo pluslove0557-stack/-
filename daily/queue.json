@@ -97,7 +97,10 @@
       "id": "ai-ppt",
       "title": "AI로 PPT 10분 만에 만들기",
       "target": "발표 자료 만들기에 밤새는 직장인·대학생",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-11-30",
+      "folder": "daily/2026-11-30-ai-ppt",
+      "groble_product_id": "iX7685"
     },
     {
       "id": "ai-chatgpt-basics",
