@@ -106,7 +106,10 @@
       "id": "ai-chatgpt-basics",
       "title": "50대도 하는 챗GPT 첫걸음",
       "target": "AI가 궁금하지만 어디서부터 해야 할지 모르는 중장년",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-01",
+      "folder": "daily/2026-12-01-ai-chatgpt-basics",
+      "groble_product_id": "LAY3JS"
     },
     {
       "id": "ai-prompt",
