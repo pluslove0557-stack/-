@@ -115,7 +115,10 @@
       "id": "ai-prompt",
       "title": "돈 되는 프롬프트 작성법 50",
       "target": "AI를 써도 원하는 결과가 안 나오는 초보",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-02",
+      "folder": "daily/2026-12-02-ai-prompt",
+      "groble_product_id": "CkA3EY"
     },
     {
       "id": "ai-kmong-seller",
