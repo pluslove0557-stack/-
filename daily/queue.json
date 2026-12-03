@@ -124,7 +124,10 @@
       "id": "ai-kmong-seller",
       "title": "AI로 크몽 서비스 판매 시작하기",
       "target": "재능 마켓에서 첫 판매를 하고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-03",
+      "folder": "daily/2026-12-03-ai-kmong-seller",
+      "groble_product_id": "J6dekR"
     },
     {
       "id": "ai-ebook-sales",
