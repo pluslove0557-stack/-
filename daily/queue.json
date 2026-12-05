@@ -133,7 +133,10 @@
       "id": "ai-ebook-sales",
       "title": "전자책 첫 판매까지 14일",
       "target": "전자책을 만들었지만 팔리지 않는 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-05",
+      "folder": "daily/2026-12-04-ai-ebook-sales",
+      "groble_product_id": "R52czG"
     },
     {
       "id": "ai-naver-blog-ads",
