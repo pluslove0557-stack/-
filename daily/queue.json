@@ -151,7 +151,10 @@
       "id": "ai-shorts-script",
       "title": "AI로 쇼츠 대본 100개 뽑기",
       "target": "쇼츠 아이디어가 바닥난 크리에이터",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-06",
+      "folder": "daily/2026-12-06-ai-shorts-script",
+      "groble_product_id": "ZmYXhC"
     },
     {
       "id": "ai-voice",
