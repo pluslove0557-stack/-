@@ -160,7 +160,10 @@
       "id": "ai-voice",
       "title": "AI 음성으로 오디오북·더빙 부업",
       "target": "목소리 노출 없이 콘텐츠를 만들고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-07",
+      "folder": "daily/2026-12-07-ai-voice",
+      "groble_product_id": "93QHRh"
     },
     {
       "id": "ai-music",
