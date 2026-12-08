@@ -169,7 +169,10 @@
       "id": "ai-music",
       "title": "AI 작곡으로 배경음악 판매하기",
       "target": "음악 지식 없이 음원 부업을 해 보고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-08",
+      "folder": "daily/2026-12-08-ai-music",
+      "groble_product_id": "93PuRh"
     },
     {
       "id": "ai-email-newsletter",
