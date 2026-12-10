@@ -187,7 +187,10 @@
       "id": "ai-online-class",
       "title": "AI로 온라인 강의 기획·제작",
       "target": "내 노하우를 강의로 팔고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-10",
+      "folder": "daily/2026-12-10-ai-online-class",
+      "groble_product_id": "2SAjQE"
     },
     {
       "id": "ai-detail-copy",
