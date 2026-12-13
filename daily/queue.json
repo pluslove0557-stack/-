@@ -205,7 +205,10 @@
       "id": "ai-small-business",
       "title": "동네 가게 사장님 AI 활용법",
       "target": "홍보·메뉴판·리뷰 답변에 시간을 쓰는 소상공인",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-13",
+      "folder": "daily/2026-12-12-ai-small-business",
+      "groble_product_id": "GJbNC9"
     },
     {
       "id": "ai-study",
