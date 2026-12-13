@@ -214,7 +214,10 @@
       "id": "ai-study",
       "title": "AI로 공부 시간 절반 줄이기",
       "target": "자격증·시험 공부가 막막한 직장인",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-13",
+      "folder": "daily/2026-12-13-ai-study",
+      "groble_product_id": "6uhgWn"
     },
     {
       "id": "ai-parenting-content",
