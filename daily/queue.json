@@ -232,7 +232,10 @@
       "id": "ai-real-estate-blog",
       "title": "AI로 부동산·재테크 블로그 운영",
       "target": "재테크 지식을 콘텐츠로 만들고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-15",
+      "folder": "daily/2026-12-15-ai-real-estate-blog",
+      "groble_product_id": "GJqSC9"
     },
     {
       "id": "ai-automation-nocode",
