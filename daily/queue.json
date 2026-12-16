@@ -241,7 +241,10 @@
       "id": "ai-automation-nocode",
       "title": "노코드 AI 업무 자동화 입문",
       "target": "개발을 몰라도 반복 업무를 자동화하고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-16",
+      "folder": "daily/2026-12-16-ai-automation-nocode",
+      "groble_product_id": "ejRJiv"
     },
     {
       "id": "ai-character",
