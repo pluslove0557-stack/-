@@ -277,7 +277,10 @@
       "id": "ai-side-roadmap",
       "title": "AI 부업 0원에서 월 100만 원 로드맵",
       "target": "어떤 AI 부업부터 시작할지 고민하는 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-20",
+      "folder": "daily/2026-12-20-ai-side-roadmap",
+      "groble_product_id": "95bQRh"
     }
   ]
 }
