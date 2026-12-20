@@ -250,7 +250,10 @@
       "id": "ai-character",
       "title": "AI 캐릭터로 이모티콘 도전",
       "target": "이모티콘 작가에 도전해 보고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-20",
+      "folder": "daily/2026-12-17-ai-character",
+      "groble_product_id": "Gk99C9"
     },
     {
       "id": "ai-review-marketing",
