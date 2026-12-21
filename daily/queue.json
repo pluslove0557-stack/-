@@ -281,6 +281,57 @@
       "date": "2026-12-20",
       "folder": "daily/2026-12-20-ai-side-roadmap",
       "groble_product_id": "95bQRh"
+    },
+    {
+      "id": "ai-agent-delegate",
+      "title": "AI 에이전트에게 업무 맡기기 입문",
+      "target": "AI 에이전트를 업무에 써 보고 싶은 직장인",
+      "status": "done",
+      "date": "2026-12-21",
+      "folder": "daily/2026-12-21-ai-agent-delegate",
+      "groble_product_id": "6dXbWn"
+    },
+    {
+      "id": "ai-search-geo",
+      "title": "AI 검색 시대 콘텐츠 노출 전략",
+      "target": "AI 검색에도 내 글이 보이길 바라는 블로거·사장님",
+      "status": "pending"
+    },
+    {
+      "id": "ai-vibe-coding",
+      "title": "코딩 몰라도 AI로 나만의 앱 만들기",
+      "target": "개발을 모르지만 간단한 도구를 직접 만들고 싶은 사람",
+      "status": "pending"
+    },
+    {
+      "id": "ai-shortform-video",
+      "title": "AI로 숏폼 영상 기획·제작하기",
+      "target": "숏폼을 꾸준히 올리고 싶은 초보 크리에이터",
+      "status": "pending"
+    },
+    {
+      "id": "ai-meeting-notes",
+      "title": "AI로 회의록·업무 보고 정리하기",
+      "target": "회의와 보고서 정리에 시간이 많이 드는 직장인",
+      "status": "pending"
+    },
+    {
+      "id": "ai-privacy-security",
+      "title": "AI 쓸 때 개인정보·보안 지키는 법",
+      "target": "AI를 업무에 쓰면서 정보 유출이 걱정되는 사람",
+      "status": "pending"
+    },
+    {
+      "id": "ai-newsletter",
+      "title": "AI로 뉴스레터 시작하기",
+      "target": "나만의 뉴스레터를 시작하고 싶은 사람",
+      "status": "pending"
+    },
+    {
+      "id": "ai-voice-audio",
+      "title": "AI 음성으로 오디오 콘텐츠 만들기",
+      "target": "목소리 노출 없이 오디오 콘텐츠를 만들고 싶은 사람",
+      "status": "pending"
     }
   ]
 }
