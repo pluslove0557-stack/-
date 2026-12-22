@@ -301,6 +301,44 @@
       "groble_product_id": "zUgAad"
     },
     {
+      "id": "ai-faceless-youtube",
+      "title": "얼굴 없이 AI로 유튜브 채널 시작하기",
+      "target": "얼굴 노출 없이 유튜브를 시작하고 싶은 사람",
+      "status": "done",
+      "source": "크몽 인기 주제 참고",
+      "date": "2026-12-22",
+      "folder": "daily/2026-12-22-ai-faceless-youtube",
+      "groble_product_id": "6dSyWn"
+    },
+    {
+      "id": "ai-diet-habit",
+      "title": "AI로 식단·운동 기록 습관 만들기",
+      "target": "다이어트·건강 습관을 꾸준히 기록하고 싶은 사람",
+      "status": "pending",
+      "source": "크몽 인기 주제 참고"
+    },
+    {
+      "id": "ai-money-record",
+      "title": "AI로 가계부·자산 기록 습관 만들기",
+      "target": "돈 관리를 기록부터 시작하고 싶은 직장인",
+      "status": "pending",
+      "source": "크몽 인기 주제 참고"
+    },
+    {
+      "id": "ai-small-startup",
+      "title": "AI로 소자본 창업 아이템 검증하기",
+      "target": "작게 창업해 보고 싶은 예비 사장님",
+      "status": "pending",
+      "source": "크몽 인기 주제 참고"
+    },
+    {
+      "id": "ai-one-source",
+      "title": "블로그 글 하나로 스레드·인스타까지 AI 재가공",
+      "target": "한 번 쓴 글을 여러 채널에 쓰고 싶은 사람",
+      "status": "pending",
+      "source": "크몽 인기 주제 참고"
+    },
+    {
       "id": "ai-vibe-coding",
       "title": "코딩 몰라도 AI로 나만의 앱 만들기",
       "target": "개발을 모르지만 간단한 도구를 직접 만들고 싶은 사람",
@@ -322,12 +360,6 @@
       "id": "ai-privacy-security",
       "title": "AI 쓸 때 개인정보·보안 지키는 법",
       "target": "AI를 업무에 쓰면서 정보 유출이 걱정되는 사람",
-      "status": "pending"
-    },
-    {
-      "id": "ai-newsletter",
-      "title": "AI로 뉴스레터 시작하기",
-      "target": "나만의 뉴스레터를 시작하고 싶은 사람",
       "status": "pending"
     },
     {
