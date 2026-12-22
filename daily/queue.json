@@ -314,29 +314,41 @@
       "id": "ai-diet-habit",
       "title": "AI로 식단·운동 기록 습관 만들기",
       "target": "다이어트·건강 습관을 꾸준히 기록하고 싶은 사람",
-      "status": "pending",
-      "source": "크몽 인기 주제 참고"
+      "status": "done",
+      "source": "크몽 인기 주제 참고",
+      "date": "2026-12-22",
+      "folder": "daily/2026-12-22-ai-diet-habit",
+      "groble_product_id": "FHnyYD"
     },
     {
       "id": "ai-money-record",
       "title": "AI로 가계부·자산 기록 습관 만들기",
       "target": "돈 관리를 기록부터 시작하고 싶은 직장인",
-      "status": "pending",
-      "source": "크몽 인기 주제 참고"
+      "status": "done",
+      "source": "크몽 인기 주제 참고",
+      "date": "2026-12-22",
+      "folder": "daily/2026-12-22-ai-money-record",
+      "groble_product_id": "QZdanF"
     },
     {
       "id": "ai-small-startup",
       "title": "AI로 소자본 창업 아이템 검증하기",
       "target": "작게 창업해 보고 싶은 예비 사장님",
-      "status": "pending",
-      "source": "크몽 인기 주제 참고"
+      "status": "done",
+      "source": "크몽 인기 주제 참고",
+      "date": "2026-12-22",
+      "folder": "daily/2026-12-22-ai-small-startup",
+      "groble_product_id": "EYXPVv"
     },
     {
       "id": "ai-one-source",
-      "title": "블로그 글 하나로 스레드·인스타까지 AI 재가공",
+      "title": "AI로 블로그 글 SNS 재가공하기",
       "target": "한 번 쓴 글을 여러 채널에 쓰고 싶은 사람",
-      "status": "pending",
-      "source": "크몽 인기 주제 참고"
+      "status": "done",
+      "source": "크몽 인기 주제 참고",
+      "date": "2026-12-22",
+      "folder": "daily/2026-12-22-ai-one-source",
+      "groble_product_id": "axKJpJ"
     },
     {
       "id": "ai-vibe-coding",
