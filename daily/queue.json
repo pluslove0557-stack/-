@@ -354,7 +354,10 @@
       "id": "ai-vibe-coding",
       "title": "코딩 몰라도 AI로 나만의 앱 만들기",
       "target": "개발을 모르지만 간단한 도구를 직접 만들고 싶은 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-23",
+      "folder": "daily/2026-12-23-ai-vibe-coding",
+      "groble_product_id": "t8kxUh"
     },
     {
       "id": "ai-shortform-video",
