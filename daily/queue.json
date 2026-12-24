@@ -363,7 +363,10 @@
       "id": "ai-shortform-video",
       "title": "AI로 숏폼 영상 기획·제작하기",
       "target": "숏폼을 꾸준히 올리고 싶은 초보 크리에이터",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-24",
+      "folder": "daily/2026-12-24-ai-shortform-video",
+      "groble_product_id": "kvTqFx"
     },
     {
       "id": "ai-meeting-notes",
