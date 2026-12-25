@@ -372,7 +372,10 @@
       "id": "ai-meeting-notes",
       "title": "AI로 회의록·업무 보고 정리하기",
       "target": "회의와 보고서 정리에 시간이 많이 드는 직장인",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-25",
+      "folder": "daily/2026-12-25-ai-meeting-notes",
+      "groble_product_id": "kvE9Fx"
     },
     {
       "id": "ai-privacy-security",
