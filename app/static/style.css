@@ -158,3 +158,11 @@ tbody input { min-width: 80px; }
 }
 
 #status { color: var(--muted); font-size: 0.9rem; }
+
+/* 쇼츠 스튜디오 */
+.sh-tabs { display: flex; gap: 6px; margin: 14px 0; flex-wrap: wrap; }
+.sh-tab { background: var(--panel-2); color: inherit; border: 1px solid var(--border); border-radius: 8px; padding: 6px 14px; cursor: pointer; }
+.sh-tab.active { background: var(--accent); color: #fff; }
+.sh-pane label { display: block; margin: 8px 0 2px; }
+.sh-wide { width: 100%; box-sizing: border-box; }
+.sh-out { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 10px; white-space: pre-wrap; overflow-x: auto; max-height: 420px; }

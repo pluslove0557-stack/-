@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% block title %}쇼츠 스튜디오{% endblock %}
+{% block content %}
+<h1>쇼츠 스튜디오</h1>
+<p class="lead">재바이럴 발굴 → 분석 → 내 해설로 재해석·현지화 → 합법 소스 장부 → 9:16 렌더.
+<br><b>정직성 원칙:</b> 남의 쇼츠를 내려받아 재업로드하는 기능은 없습니다(저작권·약관 위험). 출처 불명 영상은 렌더가 차단됩니다.</p>
+<div class="sh-tabs">
+  <button class="sh-tab active" data-tab="viral">발굴</button>
+  <button class="sh-tab" data-tab="analyze">분석</button>
+  <button class="sh-tab" data-tab="plan">재해석·현지화</button>
+  <button class="sh-tab" data-tab="sources">소스 장부</button>
+  <button class="sh-tab" data-tab="render">렌더</button>
+</div>
+
+<section class="sh-pane" id="pane-viral">
+  <p>CSV 컬럼: 제목,채널,구독자수,조회수,업로드일,길이초,언어,자막유무,그룹,URL</p>
+  <textarea id="viral-csv" rows="8" class="sh-wide"></textarea>
+  <div class="toolbar"><button id="viral-sample" class="btn-link">샘플 불러오기</button><button id="viral-run">분석</button></div>
+  <pre id="viral-out" class="sh-out"></pre>
+</section>
+
+<section class="sh-pane" id="pane-analyze" hidden>
+  <label>타임코드 자막 (<code>[0:03] 문장</code>)</label>
+  <textarea id="an-tr" rows="6" class="sh-wide"></textarea>
+  <label>댓글 (<code>좋아요수&lt;탭&gt;댓글</code>)</label>
+  <textarea id="an-cm" rows="5" class="sh-wide"></textarea>
+  <label><input type="checkbox" id="an-llm"> Claude 사용(ANTHROPIC_API_KEY 필요, 없으면 규칙 모드)</label>
+  <div class="toolbar"><button id="an-run">분석</button></div>
+  <pre id="an-out" class="sh-out"></pre>
+</section>
+
+<section class="sh-pane" id="pane-plan" hidden>
+  <label>언어 <select id="pl-lang"><option value="ko">한국어</option><option value="ja">일본어</option><option value="en">영어</option></select></label>
+  <label>길이(초) <input id="pl-dur" type="number" value="30"></label>
+  <label>강조점 <input id="pl-emp" class="sh-wide"></label>
+  <div class="toolbar"><button id="pl-run">기획안 생성</button><button id="pl-srt">SRT 내려받기</button></div>
+  <p>자막 줄은 아래에서 수정할 수 있습니다 (<code>[초] 문장</code>). 글자 수 예산 초과 시 표시됩니다.</p>
+  <textarea id="pl-lines" rows="6" class="sh-wide"></textarea>
+  <button id="pl-fit">길이 점검</button>
+  <pre id="pl-out" class="sh-out"></pre>
+</section>
+
+<section class="sh-pane" id="pane-sources" hidden>
+  <div class="toolbar">
+    <input id="sr-q" placeholder="검색어">
+    <select id="sr-prov"><option value="youtube_cc">YouTube CC</option><option value="pexels">Pexels</option></select>
+    <button id="sr-search">합법 소스 검색</button>
+  </div>
+  <p>장부 한 줄 = <code>제목 | 종류 | 작성자 | 증빙</code> (종류: own, ai_generated, stock, cc_by, permission, unknown)</p>
+  <textarea id="sr-ledger" rows="6" class="sh-wide"></textarea>
+  <div class="toolbar"><button id="sr-check">검증</button><button id="sr-export">CSV 내보내기</button></div>
+  <pre id="sr-out" class="sh-out"></pre>
+</section>
+
+<section class="sh-pane" id="pane-render" hidden>
+  <form id="rd-form">
+    <label>영상 <input type="file" name="video" accept="video/*" required></label>
+    <label>BGM(선택) <input type="file" name="bgm" accept="audio/*"></label>
+    <label>제목 <input name="title"></label>
+    <label>출처 종류 <select name="kind"><option>own</option><option>ai_generated</option><option>stock</option><option>cc_by</option><option>permission</option><option>unknown</option></select></label>
+    <label>증빙 <input name="proof"></label>
+    <label>작성자 <input name="author"></label>
+    <label>SRT(선택)</label><textarea name="srt" rows="4" class="sh-wide"></textarea>
+    <button type="submit">렌더</button>
+  </form>
+  <p id="rd-msg"></p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+const $ = s => document.querySelector(s);
+const post = (u, b) => fetch(u, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(b)});
+const show = (el, o) => el.textContent = typeof o === 'string' ? o : JSON.stringify(o, null, 2);
+document.querySelectorAll('.sh-tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.sh-tab').forEach(x => x.classList.toggle('active', x === t));
+  document.querySelectorAll('.sh-pane').forEach(p => p.hidden = p.id !== 'pane-' + t.dataset.tab);
+});
+let lastAnalysis = {}, lastPlan = null;
+$('#viral-sample').onclick = async () => { $('#viral-csv').value = (await (await fetch('/shorts/sample')).json()).csv; };
+$('#viral-run').onclick = async () => { const r = await post('/shorts/viral', {csv: $('#viral-csv').value}); show($('#viral-out'), await r.json()); };
+$('#an-run').onclick = async () => {
+  const r = await post('/shorts/analyze', {transcript: $('#an-tr').value, comments: $('#an-cm').value, use_llm: $('#an-llm').checked});
+  lastAnalysis = await r.json(); show($('#an-out'), '모드: ' + lastAnalysis.mode + '\n' + JSON.stringify(lastAnalysis, null, 2));
+};
+const parseLines = () => $('#pl-lines').value.split('\n').map(l => l.match(/^\s*\[(\d+(?:\.\d+)?)\]\s*(.*)$/)).filter(Boolean).map(m => ({t: +m[1], text: m[2]}));
+$('#pl-run').onclick = async () => {
+  const r = await post('/shorts/plan', {analysis: lastAnalysis, lang: $('#pl-lang').value, duration: +$('#pl-dur').value, emphasis: $('#pl-emp').value, use_llm: $('#an-llm').checked});
+  lastPlan = await r.json(); if (lastPlan.segments) $('#pl-lines').value = lastPlan.segments.map(s => `[${s.t}] ${s.text}`).join('\n');
+  show($('#pl-out'), '모드: ' + lastPlan.mode + '\n' + JSON.stringify(lastPlan, null, 2));
+};
+$('#pl-fit').onclick = async () => { const r = await post('/shorts/fit', {lines: parseLines(), lang: $('#pl-lang').value, duration: +$('#pl-dur').value}); show($('#pl-out'), await r.json()); };
+$('#pl-srt').onclick = async () => {
+  const r = await post('/shorts/srt', {lines: parseLines(), duration: +$('#pl-dur').value});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(await r.blob()); a.download = 'subtitles.srt'; a.click();
+};
+const ledger = () => $('#sr-ledger').value.split('\n').filter(l => l.trim()).map(l => { const p = l.split('|').map(x => x.trim()); return {title: p[0], kind: p[1], author: p[2], proof: p[3]}; });
+$('#sr-search').onclick = async () => { const r = await post('/shorts/sources/search', {query: $('#sr-q').value, provider: $('#sr-prov').value}); show($('#sr-out'), await r.json()); };
+$('#sr-check').onclick = async () => { const r = await post('/shorts/sources/check', {entries: ledger()}); show($('#sr-out'), await r.json()); };
+$('#sr-export').onclick = async () => {
+  const r = await post('/shorts/sources/export', {entries: ledger()});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(await r.blob()); a.download = 'source_ledger.csv'; a.click();
+};
+$('#rd-form').onsubmit = async e => {
+  e.preventDefault(); $('#rd-msg').textContent = '렌더 중...';
+  const r = await fetch('/shorts/render', {method: 'POST', body: new FormData(e.target)});
+  if (!r.ok) { $('#rd-msg').textContent = (await r.json()).error; return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(await r.blob()); a.download = 'shorts_9x16.mp4'; a.click();
+  $('#rd-msg').textContent = '완료';
+};
+</script>
+{% endblock %}
