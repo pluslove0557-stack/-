@@ -20,6 +20,7 @@ def create_app():
     from app.routes.listing_routes import listing_bp
     from app.routes.sourcing_routes import sourcing_bp
     from app.routes.prompts_routes import prompts_bp
+    from app.routes.shorts_routes import shorts_bp
 
     app.register_blueprint(home_bp)
     app.register_blueprint(margin_bp, url_prefix="/margin")
@@ -27,5 +28,6 @@ def create_app():
     app.register_blueprint(listing_bp, url_prefix="/listing")
     app.register_blueprint(sourcing_bp, url_prefix="/sourcing")
     app.register_blueprint(prompts_bp, url_prefix="/prompts")
+    app.register_blueprint(shorts_bp, url_prefix="/shorts")
 
     return app
