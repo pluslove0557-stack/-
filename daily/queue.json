@@ -381,7 +381,10 @@
       "id": "ai-privacy-security",
       "title": "AI 쓸 때 개인정보·보안 지키는 법",
       "target": "AI를 업무에 쓰면서 정보 유출이 걱정되는 사람",
-      "status": "pending"
+      "status": "done",
+      "date": "2026-12-26",
+      "folder": "daily/2026-12-26-ai-privacy-security",
+      "groble_product_id": "9tzgRh"
     },
     {
       "id": "ai-voice-audio",
